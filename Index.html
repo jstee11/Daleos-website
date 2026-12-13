@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Daleo’s Contract Services provides concrete work, driveways, site work, land clearing, and pole barns.">
+  <title>Daleo’s Contract Services</title>
+
+  <style>
+    /* Change these values to update the website colors. */
+    :root {
+      --background: #151613;
+      --panel: #23241f;
+      --text: #f8f5ed;
+      --muted: #d0ccc1;
+      --accent: #ffc56b;
+      --border: #44453c;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: system-ui, sans-serif;
+      line-height: 1.6;
+    }
+
+    h1, h2, h3, p {
+      margin: 0;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    a:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    .container {
+      width: min(72rem, calc(100% - 2rem));
+      margin-inline: auto;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-row, .footer-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: .5rem 1.5rem;
+      padding-block: .75rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: .75rem;
+      font-weight: 800;
+      text-decoration: none;
+      line-height: 1.2;
+    }
+
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 2.75rem;
+      height: 2.75rem;
+      background: var(--accent);
+      color: var(--background);
+      font-size: 1.5rem;
+    }
+
+    .brand small {
+      display: block;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    nav {
+      display: flex;
+      gap: 1rem;
+    }
+
+    nav a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+    }
+
+    .hero {
+      /* Put a photo next to index.html and change none to url("./project.jpg"). */
+      --project-photo: none;
+      background-image:
+        linear-gradient(110deg, #171814 5%, #24251fde 52%, #171814a8),
+        var(--project-photo);
+      background-size: cover;
+      background-position: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero .container {
+      padding-block: clamp(3.75rem, 11vw, 9rem);
+    }
+
+    h1, h2, h3 {
+      line-height: 1.1;
+    }
+
+    h1 {
+      max-width: 12ch;
+      font-size: clamp(2.75rem, 8vw, 6rem);
+      letter-spacing: -.05em;
+    }
+
+    h2 {
+      font-size: clamp(2rem, 5vw, 3.5rem);
+    }
+
+    .tagline {
+      margin-top: 1rem;
+      color: var(--accent);
+      font-size: 1.2rem;
+      font-weight: 750;
+    }
+
+    .description, .service p {
+      margin-top: .75rem;
+      color: var(--muted);
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .75rem;
+      margin-top: 1.5rem;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: .65rem 1.25rem;
+      border-radius: .25rem;
+      background: var(--accent);
+      color: var(--background);
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .button:hover {
+      background: #ffda9e;
+    }
+
+    .section {
+      padding-block: clamp(2.75rem, 7vw, 5.5rem);
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .service {
+      padding: 1.4rem;
+      border: 1px solid var(--border);
+      background: var(--panel);
+    }
+
+    .contact {
+      border-block: 1px solid var(--border);
+      background: var(--panel);
+    }
+
+    footer {
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    /* Stack the navigation, service cards, and buttons on phones. */
+    @media (max-width: 32rem) {
+      .header-row {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .services {
+        grid-template-columns: 1fr;
+      }
+
+      .actions {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body id="top">
+  <header>
+    <div class="container header-row">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">D</span>
+        <span>Daleo’s<small>Contract Services</small></span>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="home-title">
+      <div class="container">
+        <h1 id="home-title">Daleo’s Contract Services</h1>
+        <p class="tagline">Pride in every single detail!</p>
+        <p class="description">Concrete work, driveways, site work, land clearing, and pole barns.</p>
+        <div class="actions">
+          <a class="button" href="#contact">Get a quote</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Edit the service names and descriptions below. -->
+    <section class="container section" id="services" aria-labelledby="services-title">
+      <h2 id="services-title">Our services</h2>
+
+      <div class="services">
+        <article class="service">
+          <h3>Concrete &amp; driveways</h3>
+          <p>Concrete work for driveways and other projects.</p>
+        </article>
+
+        <article class="service">
+          <h3>Site work</h3>
+          <p>Prepare your property for the next phase of construction.</p>
+        </article>
+
+        <article class="service">
+          <h3>Land clearing</h3>
+          <p>Clear overgrowth to make room for your next project.</p>
+        </article>
+
+        <article class="service">
+          <h3>Pole barns</h3>
+          <p>Plan a pole barn for equipment, storage, or workspace.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title">Request a quote</h2>
+        <p class="description">Tell us what you’re planning, where the job is located, and when you’d like to get started.</p>
+        <p class="description" id="contact-status">Contact details coming soon.</p>
+
+        <div class="actions" id="contact-actions" hidden>
+          <a class="button" id="phone-link" hidden>Call Daleo’s</a>
+          <a class="button" id="email-link" hidden>Email Daleo’s</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <span>Daleo’s Contract Services</span>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script>
+    // Type the business phone number and email between the quotes.
+    // The corresponding button appears when you fill in a value.
+    const businessPhone = "";
+    const businessEmail = "";
+
+    const phone = businessPhone.trim();
+    const email = businessEmail.trim();
+
+    if (phone) {
+      const phoneLink = document.querySelector("#phone-link");
+      phoneLink.href = "tel:" + phone.replace(/[^+\d]/g, "");
+      phoneLink.hidden = false;
+    }
+
+    if (email) {
+      const emailLink = document.querySelector("#email-link");
+      emailLink.href = "mailto:" + email + "?subject=" + encodeURIComponent("Quote request");
+      emailLink.hidden = false;
+    }
+
+    if (phone || email) {
+      document.querySelector("#contact-status").hidden = true;
+      document.querySelector("#contact-actions").hidden = false;
+    }
+  </script>
+</body>
+</html>
